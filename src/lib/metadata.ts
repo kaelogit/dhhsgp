@@ -85,6 +85,7 @@ export const PUBLIC_ROUTES = [
   '/eligibility',
   '/awards',
   '/how-it-works',
+  '/how-to-apply',
   '/apply',
   '/donate',
   '/about',

@@ -25,6 +25,7 @@ export function Footer() {
               ['/eligibility', 'Eligibility'],
               ['/impact', 'Stories'],
               ['/awards', 'Awards'],
+              ['/how-to-apply', 'How to apply'],
               ['/apply', 'Apply'],
               ['/donate', 'Donate'],
               ['/faq', 'FAQ'],
